@@ -1,0 +1,6 @@
+Compiling after a change
+cmake --build .\build --config Release --parallel 8
+cmake --build .\build --config Release --parallel 8
+
+To run
+.\build\bin\win64\Release\od_main.exe

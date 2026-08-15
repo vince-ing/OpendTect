@@ -30,3 +30,16 @@
 * Prefer `OD::String`/`BufferString` over `std::string`.
 * See dGB coding guide: https://doc.opendtect.org/7.0.0/doc/Programmer/Default.htm
 
+For this project
+Build environment: Windows 10/11, Visual Studio 18 2026, MSVC x64, CMake 4.3.1, Qt 6.11.1, vcpkg x64-windows.
+OpendTect is built from C:\Users\Parad\Documents\OpendTect.
+
+The vcpkg toolchain is:
+C:\Users\Parad\Documents\vcpkg\scripts\buildsystems\vcpkg.cmake
+
+Do not change CMake, vcpkg, Qt, compiler, triplet, dependency versions, or build configuration unless explicitly asked.
+
+Prefer minimal, localized source-code changes. Preserve existing OpendTect architecture and conventions.
+
+For UI:
+Before modifying code, identify the relevant existing UI class, .h/.cc files, CMakeLists.txt dependencies, and nearby examples in the codebase. Explain briefly what you intend to change before making broad architectural changes.
