@@ -506,11 +506,11 @@ function( od_install_unknown_library _trgt _dest )
 		od_get_dll( "${_loc_debug}" _loc_debug )
 	    endif()
 	    install( PROGRAMS "${_loc_release}"
-		     DESTINATION "${_dest}"
-		     CONFIGURATION RELEASE;RELWITHDEBINFO;MINSIZEREL )
-	    install( PROGRAMS "${_loc_debug}"
-		     DESTINATION "${_dest}"
-		     CONFIGURATION DEBUG )
+        	 DESTINATION "${_dest}"
+         	 CONFIGURATIONS RELEASE RELWITHDEBINFO MINSIZEREL )
+		install( PROGRAMS "${_loc_debug}"
+         	 DESTINATION "${_dest}"
+         	 CONFIGURATIONS DEBUG )
 	    if ( UNIX )
 		cmake_path( GET _loc_release PARENT_PATH _locdir_relase )
 		if ( APPLE )
